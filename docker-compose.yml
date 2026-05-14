@@ -1,0 +1,6 @@
+services:
+  fettywaf:
+    build: .
+    command: ["--help"]
+    tty: true
+

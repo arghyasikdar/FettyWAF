@@ -1,0 +1,19 @@
+{
+  "target": "https://target.example",
+  "providers": [
+    {
+      "provider": "Cloudflare",
+      "confidence": 96,
+      "categories": ["cdn", "anti_bot", "challenge", "http2"],
+      "matched_indicators": ["cf-ray", "__cf_bm", "/cdn-cgi/challenge-platform"],
+      "rationale": ["Correlated edge, bot, challenge, and protocol evidence."]
+    }
+  ],
+  "detected_protections": [
+    "JS Challenge",
+    "Bot Mitigation",
+    "Rate Limiting",
+    "Browser Verification"
+  ]
+}
+
